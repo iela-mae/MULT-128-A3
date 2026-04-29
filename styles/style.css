@@ -167,11 +167,47 @@ button {
 
 #products-hero p {
   font-size: 16px;
-  font-weight: 300;
+  font-weight: 400;
 }
 
 /* products section */
 #products {
   padding-top: 60px;
   padding-bottom: 60px;
+}
+
+.product-row {
+  padding:  50px 0;
+  border-bottom: solid 1px #e0e0e0;
+}
+
+.product-row:last-child {
+  border-bottom: none;
+}
+
+.product-img {
+  border-radius: 16px;
+  width: 100%;
+}
+
+.product-info {
+  padding: 30px;
+}
+
+.product-info h2 {
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.product-info p {
+  font-size: 15px;
+  font-weight: 300;
+  margin-bottom: 16px;
+}
+
+.product-price {
+  font-size: 26px !important;
+  font-weight: 800 !important;
+  color: var(--dark-accent-bg);
 }
