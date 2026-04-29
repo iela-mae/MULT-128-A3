@@ -150,3 +150,28 @@ button {
   padding-top: 10px;
   font-size: 12px;
 }
+
+
+/* Products styling */
+/* products hero */
+#products-hero {
+  background-color: var(--beige-accent-bg);
+  padding: 60px 0;
+}
+
+#products-hero h1 {
+  text-transform: uppercase;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+#products-hero p {
+  font-size: 16px;
+  font-weight: 300;
+}
+
+/* products section */
+#products {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
