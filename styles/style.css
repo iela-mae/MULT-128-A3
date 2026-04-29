@@ -224,3 +224,71 @@ button {
   color: var(--dark-accent-bg);
 }
 
+
+/* footer / used AI */
+footer {
+  background-color: var(--dark-accent-bg);
+  padding: 40px 0 20px 0;
+  color: white;
+}
+
+.footer-logo {
+  width: 80px;
+  opacity: 0.9;
+}
+
+.footer-links a {
+  color: rgba(255,255,255,0.7);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 300;
+  transition: color 0.2s;
+}
+
+.footer-links a:hover {
+  color: var(--pink-accent-bg);
+}
+
+.footer-divider {
+  border-color: rgba(255,255,255,0.1);
+  margin: 24px 0 16px 0;
+}
+
+.footer-bottom {
+  font-size: 13px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.5);
+}
+
+.back-to-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.3);
+  color: white;
+  border-radius: 50px;
+  padding: 8px 20px;
+  font-size: 13px;
+  font-weight: 300;
+  text-decoration: none;
+  transition: all 0.2s;
+  margin-bottom: 32px;
+}
+
+.back-to-top:hover {
+  background-color: var(--pink-accent-bg);
+  border-color: var(--pink-accent-bg);
+  color: black;
+}
+
+.footer-moon {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: -4px 3px 0 2px var(--beige-accent-bg);
+  display: inline-block;
+  opacity: 0.8;
+  margin-bottom: 12px;
+}
