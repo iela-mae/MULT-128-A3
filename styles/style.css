@@ -83,7 +83,7 @@ button {
   margin: 0% 1rem;
   padding: 1rem;
   border-radius: 12px;
-  background: var(--beige-accent-bg);
+  background: var(--dark-accent-bg);
   box-shadow: inset 2px 2px 1px white
   4px 4px 4px rgba(0.267);
 }
@@ -93,4 +93,19 @@ button {
   width: 44px;
   float: left;
   border-radius: 6px;
+  margin-right: 1rem;
+  margin-bottom: .4rem;
+  box-shadow: inset 4px 4px 4px var(--pink-accent-bg);
+  overflow: hidden;
+}
+
+.review-img img {
+  margin: auto;
+  width: 150%;
+}
+
+.review-item h2 {
+  line-height: 100%;
+  margin-top: 4px;
+  color: white;
 }
