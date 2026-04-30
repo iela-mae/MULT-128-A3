@@ -35,7 +35,7 @@ button {
 #hero {
   position: relative;
   height: 100vh;
-  background-image: url('media/hero-sec-img.jpg');
+  background-image: url(/media/hero-sec-img.jpg);
   background-size: cover;
   background-position: center;
   display: flex;
@@ -73,7 +73,7 @@ button {
   margin-bottom: 16px;
 }
 .hero-sub {
-  font-size: 16px;
+  font-size: 20px;
   font-weight: 300;
   color: rgba(255, 255, 255, 0.8);
   max-width: 500px;
