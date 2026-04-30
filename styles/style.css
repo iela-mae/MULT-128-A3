@@ -469,6 +469,26 @@ button {
   transform: scale(1.05);
 }
 
+/* FAQs pg */
+#faqs-hero {
+  background-color: var(--beige-accent-bg);
+}
+
+.faq-btn:not(.collapsed) {
+  background-color: var(--primary-color) !important; 
+  color: black !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+}
+
+.faq-btn:not(.collapsed)::after {
+  filter: invert(1);
+}
+
+.accordion-button {
+  max-width: 100%;
+  border-radius: none;
+}
 
 /* footer for all / used AI */
 footer {
