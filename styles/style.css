@@ -154,7 +154,7 @@ button {
 
 /* Products styling */
 /* products hero */
-#products-hero {
+/* #products-hero {
   background-color: var(--beige-accent-bg);
   padding: 60px 0;
 }
@@ -168,7 +168,23 @@ button {
 #products-hero p {
   font-size: 16px;
   font-weight: 400;
+} */
+
+.carousel {
+  height: 400px;
 }
+
+.carousel-inner, .carousel-item {
+  height: 100%;
+}
+
+.carousel-item img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
 
 /* products section */
 #products {
