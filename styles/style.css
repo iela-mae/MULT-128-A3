@@ -32,9 +32,21 @@ button {
   border-radius: 50px !important;
 }
 
-.hero {
+#hero {
   padding-top: 40px;
   padding-bottom: 0;
+}
+
+#hero .btn-primary {
+  background-color: var(--pink-accent-bg);
+  border-color: var(--pink-accent-bg);
+  color: black;
+}
+
+#hero .btn-primary:hover{
+  background-color: var(--dark-accent-bg);
+  border-color: var(--dark-accent-bg);
+  color: white;
 }
 
 #hero .col {
@@ -46,7 +58,7 @@ button {
 
 #hero img {
   max-width: 100%;
-  width: 130%;
+  width: 100%
 }
 
 /* cards styling */
@@ -64,7 +76,7 @@ button {
 
 /* customer reviews */
 #reviews {
-  background-color: white;
+  background-color: var(--beige-accent-bg);
   padding-top: 50px;
   padding-bottom: 50px;
 }
@@ -154,12 +166,12 @@ button {
 
 /* Products styling */
 /* products hero */
-/* #products-hero {
-  background-color: var(--beige-accent-bg);
+#products-hero {
   padding: 60px 0;
 }
 
 #products-hero h1 {
+  text-align: center;
   text-transform: uppercase;
   font-weight: 800;
   margin-bottom: 12px;
@@ -168,7 +180,7 @@ button {
 #products-hero p {
   font-size: 16px;
   font-weight: 400;
-} */
+}
 
 .carousel {
   height: 400px;
