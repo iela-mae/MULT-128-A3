@@ -33,32 +33,28 @@ button {
 }
 
 #hero {
-  padding-top: 40px;
-  padding-bottom: 0;
-}
-
-#hero .btn-primary {
-  background-color: var(--pink-accent-bg);
-  border-color: var(--pink-accent-bg);
-  color: black;
-}
-
-#hero .btn-primary:hover{
-  background-color: var(--dark-accent-bg);
-  border-color: var(--dark-accent-bg);
-  color: white;
-}
-
-#hero .col {
+  position: relative;
+  height: 100vh;
+  background-image: url('media/hero-sec-img.jpg');
+  background-size: cover;
+  background-position: center;
   display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  margin-top: 0px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
 }
 
-#hero img {
-  max-width: 100%;
-  width: 100%;
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(16, 44, 82, 0.55);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  color: white;
+  padding: 0 20px;
 }
 
 /* About part */
