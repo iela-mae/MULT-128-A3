@@ -35,7 +35,7 @@ button {
 #hero {
   position: relative;
   height: 100vh;
-  background-image: url(/media/hero-sec-img.jpg);
+  background-image: url(../media/hero-sec-img.jpg);
   background-size: cover;
   background-position: center;
   display: flex;
@@ -235,6 +235,7 @@ button {
   opacity: 0;
   transition: opacity 0.3s ease;
   border-radius: 16px;
+  justify-content: center;
 }
 .setup-img:hover .setup-overlay {
   opacity: 1;
@@ -244,6 +245,7 @@ button {
   font-size: 14px;
   font-weight: 300;
   letter-spacing: 2px;
+  align-items: center;
 }
 
 /* teaser btn */
