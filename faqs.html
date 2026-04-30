@@ -46,34 +46,81 @@
   <!-- end navbar -->
 
 
-<!-- hero faqs -->
-<section id="faqs-hero">
-  <div class="container text-center">
-    <p class="teaser-line">✦ Need Help? ✦</p>
+  <!-- hero faqs -->
+  <section id="faqs-hero">
+    <div class="container text-center">
+      <p class="teaser-line">✦ Need Help? ✦</p>
       <h1>FAQs</h1>
       <p class="inspo-hero-sub">Everything you need to know about Moonie Lab</p>
-  </div>
-</section>
-<!-- end hero -->
+    </div>
+  </section>
+  <!-- end hero -->
 
-<!-- faqs -->
-<section id="faqs">
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-12 col-lg-8">
+  <!-- faqs -->
+  <!-- bootstrap accordion 1 -->
+  <section id="faqs">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-8">
+          <div class="accordion" id="faqAccordion">
 
-        <div class="accordion" id="faqAccordion">
-
-          <div class="accordion-item faq-item">
-            <h2 class="accordion-header">
-              
-            </h2>
+      <div class="accordion-item faq-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+            aria-expanded="true" aria-controls="collapseOne">
+            Accordion Item #1
+          </button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+          <div class="accordion-body">
+            <strong>This is the first item’s accordion body.</strong> It is shown by default, until the collapse plugin
+            adds the appropriate classes that we use to style each element. These classes control the overall
+            appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom
+            CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the
+            <code>.accordion-body</code>, though the transition does limit overflow.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+            Accordion Item #2
+          </button>
+        </h2>
+        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+          <div class="accordion-body">
+            <strong>This is the second item’s accordion body.</strong> It is hidden by default, until the collapse
+            plugin adds the appropriate classes that we use to style each element. These classes control the overall
+            appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom
+            CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the
+            <code>.accordion-body</code>, though the transition does limit overflow.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+            Accordion Item #3
+          </button>
+        </h2>
+        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+          <div class="accordion-body">
+            <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse plugin
+            adds the appropriate classes that we use to style each element. These classes control the overall
+            appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom
+            CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the
+            <code>.accordion-body</code>, though the transition does limit overflow.
           </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+        </div>
+      </div>
+    </div>
+    
+  </section>
 
 
 
@@ -91,8 +138,8 @@
 
 
 
-  
-   <!-- footer -->
+
+  <!-- footer -->
   <footer>
     <div class="container text-center">
       <a href="#" class="back-to-top">Back to Top</a>
@@ -103,7 +150,7 @@
         <img src="media/logo/main-logo.png" alt="Moonie Lab logo" class="footer-logo">
       </div>
 
-      <!-- footer nav --> 
+      <!-- footer nav -->
       <!-- used AI to quickly build a footer! -->
       <div class="footer-links d-flex justify-content-center gap-4 flex-wrap mb-3">
         <a href="index.html">Home</a>
