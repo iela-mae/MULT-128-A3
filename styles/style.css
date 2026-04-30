@@ -148,30 +148,6 @@ button {
   to   { opacity: 1;   transform: scale(1.2); }
 }
 
-/* product teaser */
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* cozy setup teasr */
 #setups-teaser {
   padding-top: 60px;
@@ -445,6 +421,27 @@ button {
   font-weight: 800 !important;
   color: var(--dark-accent-bg);
 }
+
+
+/* inspo page hero */
+#inspo-hero {
+  background-color: var(--beige-accent-bg);
+  padding: 70px 0;
+}
+
+#inspo-hero h1 {
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 900;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  margin-bottom: 12px;
+}
+
+.inspo-hero-sub {
+  
+}
+
+
 
 
 /* footer for all / used AI */
