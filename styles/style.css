@@ -57,6 +57,31 @@ button {
   padding: 0 20px;
 }
 
+
+.hero-content h1 {
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: white;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.hero-content .teaser-line {
+  color: var(--pink-accent-bg);
+  margin-bottom: 16px;
+}
+.hero-sub {
+  font-size: 16px;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 500px;
+  margin: 0 auto 24px auto;
+  line-height: 1.7;
+}
+
+
 /* About part */
 .about {
   padding-top: 60px;
