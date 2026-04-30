@@ -179,12 +179,19 @@ button {
   padding: 12px 32px;
   border-radius: 40px;
   font-size: 14px;
-  
+  font-weight: 400;
+  letter-spacing: 1px;
+  transition: all 0.2s;
+}
+
+.btn-teaser:hover {
+  background-color: var(--pink-accent-bg);
+  color: black;
 }
 
 /* customer reviews */
 #reviews {
-  background-color: var(--beige-accent-bg);
+  background-color: white;
   padding-top: 50px;
   padding-bottom: 50px;
 }
@@ -361,7 +368,7 @@ button {
 }
 
 
-/* footer / used AI */
+/* footer for all / used AI */
 footer {
   background-color: var(--dark-accent-bg);
   padding: 40px 0 20px 0;
