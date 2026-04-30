@@ -444,10 +444,10 @@ button {
   margin-bottom: 0;
 }
 
-#hero-gallery {
+#inspo-gallery {
   padding-top: 60px;
   padding-bottom: 60px;
-  background-color: white;
+  background-color: var(--beige-accent-bg);
 }
 
 .inspo-img {
@@ -468,8 +468,6 @@ button {
 .inspo-img:hover img {
   transform: scale(1.05);
 }
-
-
 
 
 /* footer for all / used AI */
