@@ -61,37 +61,116 @@ button {
   width: 100%;
 }
 
-/* cards styling */
-#hero .card {
-  box-shadow: 4px 4px 16px rgba(0, 0, 0, 0.07);
-  border: 0;
-  text-align: center;
-  border-radius: 16px;
-  transition: transform 0.2s;
-  background-color: var(--dark-accent-bg);
+/* About part */
+.about {
+  padding-top: 60px;
+  padding-bottom: 60px;
 }
 
-#hero .card:hover {
-  transform: translateY(-4px);
-}
-
-#hero .card-title {
-  font-weight: 700;
+.about h2 {
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
   margin-bottom: 8px;
 }
 
-#hero .card-text {
-  font-size: 14px;
-  font-weight: 300;
-  color: #555;
+.about-line {
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: 3px;
+  color: var(--primary-color);
+  font-weight: 400;
+  margin-bottom: 10px;
 }
 
-.card-body .icon {
-  width: 40px;
-  height: 40px;
-  margin-bottom: 20px;
-  justify-content: center;
+.about-card {
+  background-color: var(--pink-accent-bg);
+  border-radius: 24px;
+  padding: 50px 40px;
 }
+
+.about-heading {
+  font-weight: 800;
+  font-size: clamp(1.2rem, 3vw, 1.6rem);
+  margin-bottom: 16px;
+  color: var(--dark-accent-bg);
+}
+
+.about-body {
+  font-size: 15px;
+  font-weight: 300;
+  color: #333;
+  margin-bottom: 12px;
+  line-height: 1.7;
+}
+
+/* Used AI to style the moon graphics */
+.about-moon-wrap {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  margin: 0 auto;
+}
+
+.about-moon {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: -22px 10px 0 8px var(--dark-accent-bg);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: floatMoon 4s ease-in-out infinite;
+}
+
+.about-star {
+  position: absolute;
+  background: var(--dark-accent-bg);
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+  animation: twinkle 2s infinite alternate;
+}
+
+.about-star.s1 { width: 20px; height: 20px; top: 10%;  left: 10%;  animation-delay: 0s; }
+.about-star.s2 { width: 14px; height: 14px; top: 15%;  right: 10%; animation-delay: 0.4s; }
+.about-star.s3 { width: 18px; height: 18px; bottom: 15%; left: 20%; animation-delay: 0.8s; }
+.about-star.s4 { width: 12px; height: 12px; bottom: 10%; right: 15%; animation-delay: 0.3s; }
+.about-star.s5 { width: 16px; height: 16px; top: 45%;  right: 5%;  animation-delay: 0.6s; }
+
+@keyframes floatMoon {
+  0%, 100% { transform: translate(-50%, -50%); }
+  50%       { transform: translate(-50%, calc(-50% - 10px)); }
+}
+
+@keyframes twinkle {
+  from { opacity: 0.3; transform: scale(1); }
+  to   { opacity: 1;   transform: scale(1.2); }
+}
+
+/* product teaser */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* cozy setup teasr */
 #setups-teaser {
